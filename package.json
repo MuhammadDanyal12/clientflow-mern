@@ -1,0 +1,14 @@
+{
+  "name": "clientflow-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Freelancer CRM and invoice studio built with the MERN stack",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test",
+    "build": "npm --prefix client run build"
+  },
+  "devDependencies": { "concurrently": "^9.1.2" }
+}
